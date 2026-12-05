@@ -6,4 +6,6 @@ Entry for [The Easiest Bounty in the World](https://make.fun/bounty/u-pad1221-th
 
 # The Easiest Bounty in the World
 
-A one-line text entry: a Python program that writes the entry text to /output/entry.txt.
+A one-word text entry: a Python program that writes the entry word to /output/entry.txt.
+
+The word is **hiraeth** — a Welsh word for a deep longing for a home that never was, or that never existed. It is beautiful, strange, and powerful in a single breath, and it needs no explanation to hit: everyone has felt homesick for somewhere they cannot return to. It was chosen over the obvious first pick, serendipity, because it is fresher and carries more charge.
